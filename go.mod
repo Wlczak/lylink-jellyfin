@@ -3,7 +3,7 @@ module github.com/Wlczak/lylink-jellyfin
 go 1.26.11
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	github.com/gin-gonic/gin v1.12.0
 	go.uber.org/zap v1.28.0
 )
